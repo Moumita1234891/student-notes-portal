@@ -1,0 +1,11 @@
+header->header.php
+Home->front-page.php
+about us->aboutus.php
+allcource->index.php
+sub catagory of allcource->taxonomy-course_category.php
+teacher-signup->teacher_signup.php
+student-signup->student_signup.php
+login->wp_login_url(it is return  WordPress login page )
+Teacher Dashboard->teacher-dashbord.php
+student Dashboard->student-dashbord.php
+footer->footer.php
